@@ -174,7 +174,7 @@ theme=funky
 
 ---
 
-![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OmwlYAm8vK83-rjWg8qrBQHaLh%3Fpid%3DApi&f=1&ipt=f7071c855ab6d8497688b183aaba4764768753a4676893d35774139482c15298&ipo=images)
+[![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.OmwlYAm8vK83-rjWg8qrBQHaLh%3Fpid%3DApi&f=1&ipt=f7071c855ab6d8497688b183aaba4764768753a4676893d35774139482c15298&ipo=images)](https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow)
 
 ---
 
@@ -186,7 +186,7 @@ theme=funky
 
 ---
 
-[![](./resources/socrates.jpg)](![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.greekboston.com%2Fwp-content%2Fuploads%2F2017%2F02%2FSocrates.jpg&f=1&nofb=1&ipt=d38f9565cd82667ab9c2834f6f4e9135e2f11b5457cf27cc4b7d9a4f1d17d4a6&ipo=images))
+[![](./resources/socrates.jpg)](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.greekboston.com%2Fwp-content%2Fuploads%2F2017%2F02%2FSocrates.jpg&f=1&nofb=1&ipt=d38f9565cd82667ab9c2834f6f4e9135e2f11b5457cf27cc4b7d9a4f1d17d4a6&ipo=images)
 
 ---
 
